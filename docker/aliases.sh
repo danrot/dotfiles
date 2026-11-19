@@ -1,5 +1,7 @@
+alias d='docker'
+alias dr='docker run --rm'
 alias dc='docker compose'
 alias dcb='docker compose build'
 alias dcu='docker compose up'
 alias dce='docker compose exec'
-alias dcr='docker compose run'
+alias dcr='docker compose run --rm'
